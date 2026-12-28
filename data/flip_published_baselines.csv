@@ -1,0 +1,14 @@
+model,one_vs_rest,two_vs_rest,three_vs_rest,low_vs_high
+ESM-1b (per AA),0.28,0.55,0.79,0.59
+ESM-1b (mean),0.32,0.36,0.54,0.13
+ESM-1b (mut mean),-0.08,0.19,0.49,0.45
+ESM-1v (per AA),0.28,0.28,0.82,0.51
+ESM-1v (mean),0.32,0.32,0.77,0.1
+ESM-1v (mut mean),0.19,0.19,0.8,0.49
+ESM-untrained (per AA),0.06,0.06,0.48,0.23
+ESM-untrained (mean),0.05,0.05,0.46,0.1
+ESM-untrained (mut mean),0.21,0.21,0.57,0.13
+Ridge,0.28,0.59,0.76,0.34
+CNN,0.17,0.32,0.83,0.51
+Levenshtein,0.17,0.16,-0.04,-0.1
+BLOSUM62,0.15,0.14,0.01,-0.13
